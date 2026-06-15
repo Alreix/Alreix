@@ -10,22 +10,27 @@
 
 ## About me
 
-I'm a Full-Stack Software Engineering student based in France, currently training at Holberton School.
+I'm a Software Engineering student based in France, currently training at Holberton School.
 
-My background combines low-level programming, backend development, databases and frontend fundamentals. I enjoy understanding how things work under the hood, from memory management and system calls in C to API design, authentication and database modeling in web applications.
+My background combines low-level programming, backend development, databases and frontend fundamentals. I enjoy understanding how things work under the hood, from memory management and system calls in C to API design, authentication, database modeling and secure web applications.
 
-I am currently focused on building strong foundations in software engineering and creating clean, useful and well-documented projects.
+I am currently building strong foundations in software engineering while preparing to specialize in cybersecurity. I am especially interested in how systems, networks, applications and data can be designed, protected and understood from a technical point of view.
+
+I also keep a strong interest in backend development and APIs, because I see them as an important part of building reliable, secure and useful applications.
 
 ---
 
 ## Current focus
 
+- Preparing for a cybersecurity specialization
+- Strengthening my understanding of networking, Linux and system fundamentals
+- Practicing low-level programming, algorithms and data structures in C
 - Building backend applications with Python, Flask and REST APIs
-- Strengthening my understanding of databases, SQL and ORM patterns
+- Improving my understanding of authentication, authorization and secure API design
+- Working with databases, SQL and ORM patterns
 - Improving my architecture skills through layered application design
-- Practicing algorithms, data structures and low-level programming in C
 - Creating cleaner, more professional GitHub repositories and documentation
-- Preparing for a Full-Stack / Backend apprenticeship
+- Looking for an apprenticeship related to cybersecurity, backend development or secure software engineering
 
 ---
 
@@ -134,53 +139,6 @@ Frontend projects focused on HTML, CSS and JavaScript fundamentals.
 
 ---
 
-## Holberton Curriculum Projects
-
-### [Higher Level Programming](https://github.com/Alreix/holbertonschool-higher_level_programming)
-
-Python and high-level programming projects completed during the Holberton School curriculum.
-
-**Tech:** Python, SQL, object-oriented programming  
-**Focus:** Python fundamentals, data structures, exceptions, classes, inheritance, SQL and backend foundations
-
----
-
-### [Low Level Programming](https://github.com/Alreix/holbertonschool-low_level_programming)
-
-Collection of C programming projects focused on low-level problem solving.
-
-**Tech:** C  
-**Focus:** pointers, memory allocation, recursion, arrays, strings, linked lists and file handling
-
----
-
-### [Sorting Algorithms](https://github.com/Alreix/holbertonschool-sorting_algorithms)
-
-Implementation of sorting algorithms in C.
-
-**Tech:** C  
-**Focus:** sorting algorithms, Big O notation, algorithmic complexity and performance analysis
-
----
-
-### [Binary Trees](https://github.com/Alreix/holbertonschool-binary_trees)
-
-Implementation of binary tree algorithms in C.
-
-**Tech:** C  
-**Focus:** tree traversal, insertion, height, depth, leaves, nodes and binary tree structure analysis
-
----
-
-### [Shell Basics](https://github.com/Alreix/holbertonschool-shell)
-
-Shell and Linux command-line projects.
-
-**Tech:** Shell, Bash, Linux  
-**Focus:** command-line navigation, permissions, redirections, scripting basics and Linux environment usage
-
----
-
 ### [IBM Certificates](https://github.com/Alreix/holbertonschool-france-certificates-ibm)
 
 Collection of certifications earned during the Holberton School curriculum.
@@ -191,13 +149,17 @@ Collection of certifications earned during the Holberton School curriculum.
 
 ## What I am looking for
 
-I am currently looking for an apprenticeship opportunity where I can grow as a Full-Stack or Backend developer.
+I am currently looking for an apprenticeship opportunity where I can grow in cybersecurity, backend development or secure software engineering.
 
 I am especially interested in:
 
+- cybersecurity fundamentals;
+- secure software development;
 - backend development;
-- API design;
+- API design and security;
+- authentication and access control;
 - database-driven applications;
+- Linux, networking and system fundamentals;
 - clean architecture;
 - practical software used by real users;
 - collaborative engineering environments.
