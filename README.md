@@ -94,7 +94,7 @@ I also keep a strong interest in backend development and APIs, because I see the
 
 ## Featured Projects
 
-### [HBnB — Airbnb-like Backend Application](https://github.com/Alreix/holbertonschool-hbnb)
+### [HBnB — Airbnb-like Backend Application](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-hbnb)
 
 Backend application inspired by Airbnb, developed as part of the Holberton School curriculum.
 
@@ -103,7 +103,7 @@ Backend application inspired by Airbnb, developed as part of the Holberton Schoo
 
 ---
 
-### [Simple Shell](https://github.com/Alreix/holbertonschool-simple_shell)
+### [Simple Shell](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-simple_shell)
 
 A minimal UNIX command-line interpreter written in C.
 
@@ -112,7 +112,7 @@ A minimal UNIX command-line interpreter written in C.
 
 ---
 
-### [_printf](https://github.com/Alreix/holbertonschool-printf)
+### [_printf](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-printf)
 
 Custom implementation of the C `printf` function.
 
@@ -121,7 +121,7 @@ Custom implementation of the C `printf` function.
 
 ---
 
-### [Web Back-End Projects](https://github.com/Alreix/holbertonschool-web_back_end)
+### [Web Back-End Projects](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-web_back_end)
 
 Collection of backend projects focused on JavaScript, Node.js, Express and asynchronous programming.
 
@@ -130,7 +130,7 @@ Collection of backend projects focused on JavaScript, Node.js, Express and async
 
 ---
 
-### [Web Front-End Projects](https://github.com/Alreix/holbertonschool-web_front_end)
+### [Web Front-End Projects](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-web_front_end)
 
 Frontend projects focused on HTML, CSS and JavaScript fundamentals.
 
@@ -139,7 +139,7 @@ Frontend projects focused on HTML, CSS and JavaScript fundamentals.
 
 ---
 
-### [IBM Certificates](https://github.com/Alreix/holbertonschool-france-certificates-ibm)
+### [IBM Certificates](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-france-certificates-ibm)
 
 Collection of certifications earned during the Holberton School curriculum.
 
