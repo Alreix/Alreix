@@ -1,99 +1,92 @@
 <h1 align="center">Morgane Abbattista</h1>
-
 <p align="center">
-  <strong>Cybersecurity Student · Software Engineering Background</strong><br>
-  Linux &nbsp;·&nbsp; Networking &nbsp;·&nbsp; Security Automation &nbsp;·&nbsp; Application Security
+  <strong>Cybersecurity Student</strong> &nbsp;·&nbsp; Software Engineering Background<br>
+  <sub>Var, France &nbsp;·&nbsp; Open to cybersecurity apprenticeships and junior roles</sub>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/morgane-abbattista"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://github.com/Alreix/holbertonschool-cybersecurity"><img src="https://img.shields.io/badge/Cybersecurity%20Coursework-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Cybersecurity coursework"></a>
-  <a href="https://github.com/Alreix/CADRI"><img src="https://img.shields.io/badge/Featured%20Project%20%E2%80%94%20CADRI-334155?style=for-the-badge&logo=github&logoColor=white" alt="CADRI project"></a>
+  <a href="https://github.com/Alreix/holbertonschool-cybersecurity"><img alt="Cybersecurity coursework" src="https://img.shields.io/badge/Cybersecurity_Labs-0F766E?style=for-the-badge&logo=linux&logoColor=white"></a>
+  <a href="https://github.com/Alreix/CADRI"><img alt="CADRI project" src="https://img.shields.io/badge/CADRI-1E344A?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/morgane-abbattista"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
 </p>
 
-<p align="center"><em>Based in Var, France · Seeking cybersecurity apprenticeships and junior opportunities</em></p>
+I’m Morgane. I started out writing C programs and building web applications. Now I’m learning how to secure the systems they run on. I’m particularly interested in how a Linux host reveals unexpected changes and how an API decides who can access a resource.
 
----
+<p align="center">
+  <a href="#selected-projects">Projects</a> &nbsp; / &nbsp;
+  <a href="#cybersecurity-coursework">Cybersecurity</a> &nbsp; / &nbsp;
+  <a href="#technical-skills">Technical skills</a> &nbsp; / &nbsp;
+  <a href="#education">Education</a>
+</p>
 
-## About me
+## Selected projects
 
-I am a cybersecurity student with a background in software engineering. I completed the fundamentals curriculum at Holberton School and began a cybersecurity specialization, which I am looking to continue.
+### [Linux Hardening Automation](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/linux_security/1x05_hardening) · Ubuntu lab
 
-My training combines **low-level programming, backend and frontend development, databases, software architecture and Linux systems**. I enjoy understanding how things work, connecting theory to practical projects, and exploring how systems, networks and applications can be protected.
+A modular Bash project that applies selected SSH, account and firewall settings. The scripts read a shared configuration, check the resulting settings and write an audit report.
 
-I am currently developing my cybersecurity knowledge and looking for an opportunity to continue learning within a technical team.
+`Bash` · `Ubuntu` · `OpenSSH` · `PAM`
 
-## Cybersecurity — Currently Learning & Practicing
+### [CADRI](https://github.com/Alreix/CADRI) · Municipal field operations
 
-My [cybersecurity coursework](https://github.com/Alreix/holbertonschool-cybersecurity) covers eight hands-on modules. These are areas I have studied and practiced in educational projects, not claims of professional expertise.
+We built an intranet for municipal teams to assign and track field work. An agent sees only their assigned missions, while a manager can review the whole team’s workload. The Flask API enforces these rules across three roles.
 
-| Area | Subjects studied and practiced |
-| :--- | :--- |
-| **Linux security & administration** | Linux command line, filesystem, ownership, permissions, SUID, SGID, sticky bit, security-related file inspection |
-| **Identity & access management** | User and group management, SSH, sudo, PAM, password policies, account auditing, authentication and access control |
-| **System visibility & monitoring** | Processes, services, listening ports, system logs, file integrity checks and basic auditing |
-| **Security automation & hardening** | Bash, systemd services and timers, security checks, SSH hardening, firewall fundamentals, configuration verification and audit reporting |
-| **Networking & network services** | OSI model, TCP/IP, IP and MAC addresses, TCP/UDP, ports, CIDR, subnetting, basic routing, DNS and DHCP |
-| **Application security fundamentals** | JWT, password hashing, session management, RBAC, authorization, input validation and API security |
+[Permissions](https://github.com/Alreix/CADRI#roles-and-permissions) · [Architecture](https://github.com/Alreix/CADRI#application-architecture) · [Tests](https://github.com/Alreix/CADRI#testing-and-qa)
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Bash / Shell](https://img.shields.io/badge/Bash%20%2F%20Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![SSH](https://img.shields.io/badge/SSH-334155?style=flat-square&logo=openssh&logoColor=white) ![systemd](https://img.shields.io/badge/systemd-334155?style=flat-square) ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-334155?style=flat-square) ![DNS](https://img.shields.io/badge/DNS-334155?style=flat-square) ![DHCP](https://img.shields.io/badge/DHCP-334155?style=flat-square)
+`Flask` · `React` · `PostgreSQL` · `Docker Compose` · `JWT`
 
-## Featured projects
+### [Sentinel](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/linux_security/1x04_security_automation) · Linux monitoring lab
 
-### [Cybersecurity — Coursework & Practical Projects](https://github.com/Alreix/holbertonschool-cybersecurity)
+A systemd timer schedules checks on processes, files and listening TCP ports. Each check produces a JSON event that makes it possible to trace what changed between runs.
 
-Academic exercises and practical projects from my cybersecurity specialization at Holberton School, covering Linux security, identity management, system visibility, automation, hardening, networking and network services.
+`Bash` · `systemd` · `JSON`
 
-- **Linux:** [Fundamentals](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/linux_security/1x00_linux_fundamentals) · [Shell operations](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/linux_security/1x01_shell_ops) · [Identity management](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/linux_security/1x02_identity_management) · [System visibility](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/linux_security/1x03_system_visibility) · [Security automation](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/linux_security/1x04_security_automation) · [Hardening](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/linux_security/1x05_hardening)
-- **Networks:** [Network fundamentals](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/network_security/2x00_network_fundamentals) · [Network services](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/network_security/2x01_network_services)
+<details>
+<summary><strong>More projects</strong> · HBnB, Simple Shell and first-year coursework</summary>
 
-#### [Linux Hardening Automation](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/linux_security/1x05_hardening)
+### [HBnB](https://github.com/Alreix/holbertonschool-hbnb)
 
-Modular Bash framework for an Ubuntu lab, applying selected SSH, identity, network and system policies with central configuration, verification, logging and audit reporting.
+An academic accommodation platform built in stages, from UML diagrams to a Flask REST API and a JavaScript interface. The API checks ownership before allowing changes to listings and reviews.
 
-![Bash / Shell](https://img.shields.io/badge/Bash%20%2F%20Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![SSH](https://img.shields.io/badge/SSH-334155?style=flat-square&logo=openssh&logoColor=white)
-
-#### [Sentinel — Security Monitoring](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/linux_security/1x04_security_automation)
-
-Scheduled Linux security agent that checks configured processes, file integrity and listening ports, and records structured JSON events.
-
-![Bash / Shell](https://img.shields.io/badge/Bash%20%2F%20Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![systemd](https://img.shields.io/badge/systemd-334155?style=flat-square)
-
-<sub>Hardening and Sentinel are educational lab projects. Their documented limitations matter; they are not production security products.</sub>
-
-### [CADRI — Municipal Management Platform](https://github.com/Alreix/CADRI)
-
-Collaborative full-stack intranet designed for municipal technical services to plan, assign, track and validate field interventions.
-
-**Project focus:** layered architecture, REST API, relational database design, JWT access tokens and refresh sessions, RBAC (role-based access control), automated tests and containerized workflows.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Flask-RESTX](https://img.shields.io/badge/Flask--RESTX-334155?style=flat-square&logo=flask&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-1D74B8?style=flat-square&logo=docker&logoColor=white) ![JWT Authentication](https://img.shields.io/badge/JWT%20Authentication-111827?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-<sub>Collaborative application project; production deployment is not claimed.</sub>
-
-### [HBnB — Full-Stack Web Application](https://github.com/Alreix/holbertonschool-hbnb)
-
-Academic accommodation platform developed in stages, from technical design and architecture to backend API, database persistence, authentication and frontend integration.
-
-**Project focus:** layered architecture, REST endpoints, validation, password hashing, authorization and data modeling.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Flask-RESTX](https://img.shields.io/badge/Flask--RESTX-334155?style=flat-square&logo=flask&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![JWT Authentication](https://img.shields.io/badge/JWT%20Authentication-111827?style=flat-square&logo=jsonwebtokens&logoColor=white) ![bcrypt](https://img.shields.io/badge/bcrypt-334155?style=flat-square) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-663399?style=flat-square&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+`Python` · `SQLAlchemy` · `SQLite` · `bcrypt` · `JWT`
 
 ### [Simple Shell](https://github.com/Alreix/holbertonschool-simple_shell)
 
-A minimal UNIX command interpreter in C, exploring process creation, command parsing, PATH resolution, environment handling, system calls and memory management.
+A UNIX command interpreter in C. It parses input, searches the PATH and launches processes, bringing together system calls, environment variables and memory management.
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-### [Software Engineering — First Year Fundamentals](https://github.com/Alreix/holberton-first-year-fundamentals)
-
-Monorepo indexing my first-year work, from low-level programming and algorithms to systems, networking and web applications.
+### [First-year coursework](https://github.com/Alreix/holberton-first-year-fundamentals)
 
 [Custom `printf`](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-printf) · [Binary trees](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-binary_trees) · [Sorting algorithms](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-sorting_algorithms) · [C programming](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-low_level_programming) · [Web backend](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-web_back_end) · [Web frontend](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-web_front_end)
 
+</details>
+
+## Cybersecurity coursework
+
+I began my cybersecurity specialization at Holberton School. My [eight practical modules](https://github.com/Alreix/holbertonschool-cybersecurity) cover Linux security and networking. I also practice application security through CADRI and HBnB.
+
+**Systems** · Account permissions, SSH, service monitoring and hardening  
+**Networks** · IPv4 addressing, routing, DNS and DHCP  
+**Applications** · Password hashing, role-based access and session management
+
+<details>
+<summary><strong>Explore all eight modules</strong> · Exercises and topics</summary>
+
+- [Fundamentals](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/linux_security/1x00_linux_fundamentals) — File ownership, permissions, SUID, SGID and the sticky bit.
+- [Shell operations](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/linux_security/1x01_shell_ops) — Bash pipelines, text processing, redirection and log rotation.
+- [Identity management](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/linux_security/1x02_identity_management) — User and group audits, SSH keys, sudo and PAM password policies.
+- [System visibility](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/linux_security/1x03_system_visibility) — Process trees, listening ports and system logs.
+- [Security automation](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/linux_security/1x04_security_automation) — Scheduled checks, file integrity and structured events.
+- [Hardening](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/linux_security/1x05_hardening) — Firewall rules, SSH configuration and audit reports.
+- [Network fundamentals](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/network_security/2x00_network_fundamentals) — IPv4, CIDR, subnetting, gateways and routing.
+- [Network services](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/network_security/2x01_network_services) — DNS resolution, record types, reverse lookups and DHCP.
+
+My [networking foundations](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-network) also cover the OSI model, MAC addresses, TCP and UDP.
+
+</details>
+
 ## Technical skills
 
-Technologies studied or used during my training and projects. The React, infrastructure and testing stack also includes experience from collaborative projects such as CADRI.
+Tools and technologies I’ve worked with in coursework and team projects.
 
 **Programming & scripting**
 
@@ -127,7 +120,8 @@ Technologies studied or used during my training and projects. The React, infrast
 
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge) ![GCC](https://img.shields.io/badge/GCC-334155?style=for-the-badge) ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white) ![cURL](https://img.shields.io/badge/cURL-073551?style=for-the-badge&logo=curl&logoColor=white) ![Mailpit](https://img.shields.io/badge/Mailpit-334155?style=for-the-badge)
 
-## Software engineering foundations
+<details>
+<summary><strong>Software engineering foundations</strong> · Systems, algorithms, architecture and web development</summary>
 
 | Domain | Topics |
 | :--- | :--- |
@@ -138,32 +132,24 @@ Technologies studied or used during my training and projects. The React, infrast
 | **Backend & data** | REST API design, routes, input validation, authentication, authorization, relational modeling, database relationships, ORM and migrations |
 | **Engineering practices** | Version control, collaborative development, technical documentation, automated testing, CI/CD and containerization fundamentals |
 
-## Education & continuous learning
+</details>
 
-**Holberton School — Software Engineering Fundamentals**  
-Completed intensive project-based first-year fundamentals training. [Coursework and projects](https://github.com/Alreix/holberton-first-year-fundamentals)
+## Education
 
-**Cybersecurity Studies**  
-Started the cybersecurity specialization at Holberton School in 2026; continuing to develop my knowledge of Linux security, networking, system administration, security automation and application security.
+**Holberton School** · Completed the [first-year software engineering fundamentals curriculum](https://github.com/Alreix/holberton-first-year-fundamentals) and began the cybersecurity specialization in 2026. I’m looking to continue my studies alongside hands-on work in a technical team.
 
-### IBM course certificates & badges
+<details>
+<summary><strong>IBM course certificates and badges</strong> · Six completed courses</summary>
 
-| Completed course | Evidence |
-| :--- | :--- |
-| Introduction to Open Source | [Certificate](https://github.com/Alreix/holbertonschool-france-certificates-ibm/blob/main/certificates-trimester-1/certificate-oss.png) |
-| Agile Explorer | [Badge](https://github.com/Alreix/holbertonschool-france-certificates-ibm/blob/main/certificates-trimester-1/certificate-agile.png) |
-| Project Management Fundamentals | [Certificate](https://github.com/Alreix/holbertonschool-france-certificates-ibm/blob/main/certificates-trimester-2/certificate-project-management-1.pdf) |
-| SQL and Relational Databases 101 | [Certificate](https://github.com/Alreix/holbertonschool-france-certificates-ibm/blob/main/certificates-trimester-2/certificate-sql.pdf) |
-| Introduction to Cloud | [Certificate](https://github.com/Alreix/holbertonschool-france-certificates-ibm/blob/main/certificates-trimester-3/certificate-cloud.pdf) |
-| Cybersecurity Fundamentals | [Badge](https://github.com/Alreix/holbertonschool-france-certificates-ibm/blob/main/certificates-trimester-3/certificate-cyber-1.pdf) |
+- [Cybersecurity Fundamentals](https://github.com/Alreix/holbertonschool-france-certificates-ibm/blob/main/certificates-trimester-3/certificate-cyber-1.pdf)
+- [Introduction to Cloud](https://github.com/Alreix/holbertonschool-france-certificates-ibm/blob/main/certificates-trimester-3/certificate-cloud.pdf)
+- [SQL and Relational Databases 101](https://github.com/Alreix/holbertonschool-france-certificates-ibm/blob/main/certificates-trimester-2/certificate-sql.pdf)
+- [Introduction to Open Source](https://github.com/Alreix/holbertonschool-france-certificates-ibm/blob/main/certificates-trimester-1/certificate-oss.png)
+- [Agile Explorer](https://github.com/Alreix/holbertonschool-france-certificates-ibm/blob/main/certificates-trimester-1/certificate-agile.png)
+- [Project Management Fundamentals](https://github.com/Alreix/holbertonschool-france-certificates-ibm/blob/main/certificates-trimester-2/certificate-project-management-1.pdf)
 
-<sub>These are course certificates and learning badges, not academic degrees or professional certifications.</sub>
+</details>
 
 ---
 
-<p align="center">
-  <strong>Let's connect</strong><br>
-  <a href="https://www.linkedin.com/in/morgane-abbattista">LinkedIn — Morgane Abbattista</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Alreix">GitHub — Alreix</a>
-</p>
+<p align="center"><a href="https://www.linkedin.com/in/morgane-abbattista"><strong>Connect with me on LinkedIn</strong></a></p>
