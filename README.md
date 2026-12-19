@@ -26,8 +26,6 @@ The areas below reflect study and practice in my [cybersecurity specialization w
 
 ### Linux Security & Administration
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![Bash / Shell](https://img.shields.io/badge/Bash%20%2F%20Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-
 - Linux command line, filesystem, file ownership and permissions.
 - SUID, SGID and sticky bit; security-related file inspection.
 - System administration fundamentals and safe configuration review.
@@ -46,8 +44,6 @@ The areas below reflect study and practice in my [cybersecurity specialization w
 
 ### Security Automation & Hardening
 
-![Bash / Shell](https://img.shields.io/badge/Bash%20%2F%20Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![systemd](https://img.shields.io/badge/systemd-334155?style=for-the-badge)
-
 - Bash scripting; systemd services and timers; automation of selected security checks.
 - Linux and SSH hardening, firewall fundamentals and security configuration.
 - Verification, audit reporting and review of configuration changes.
@@ -59,8 +55,6 @@ The areas below reflect study and practice in my [cybersecurity specialization w
 - DNS and DHCP, including resolver configuration and record lookups.
 
 ### Application Security Fundamentals
-
-![JWT Authentication](https://img.shields.io/badge/JWT%20Authentication-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
 - JWT, password hashing, role-based access control and session management.
 - Authentication, authorization, input validation and API security fundamentals practiced in web projects.
@@ -75,8 +69,6 @@ The areas below reflect study and practice in my [cybersecurity specialization w
 
 **Purpose:** Connect security concepts with hands-on Linux and networking work, then develop larger projects such as Sentinel and Linux Hardening Automation.
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Bash / Shell](https://img.shields.io/badge/Bash%20%2F%20Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![systemd](https://img.shields.io/badge/systemd-334155?style=for-the-badge)
-
 ---
 
 ### [Linux Hardening Automation](https://github.com/Alreix/holbertonschool-cybersecurity/tree/main/linux_security/1x05_hardening)
@@ -84,8 +76,6 @@ The areas below reflect study and practice in my [cybersecurity specialization w
 **Context and purpose:** Educational modular Bash framework for an Ubuntu lab. It applies selected Linux, SSH, identity and network policies so configuration changes can be repeatable and reviewable.
 
 **What I practiced:** Central configuration, modules with separate responsibilities, checks after changes, logging and an audit report. It does not certify compliance with an official standard and is not production ready.
-
-![Bash / Shell](https://img.shields.io/badge/Bash%20%2F%20Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 
 ---
 
@@ -95,8 +85,6 @@ The areas below reflect study and practice in my [cybersecurity specialization w
 
 **What I practiced:** Bash automation, structured JSON event logging, file integrity checks and a systemd timer. Its detection and response methods have technical limits described in the project README; it is not a complete security product.
 
-![Bash / Shell](https://img.shields.io/badge/Bash%20%2F%20Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![systemd](https://img.shields.io/badge/systemd-334155?style=for-the-badge)
-
 ---
 
 ### [CADRI — Municipal Management Platform](https://github.com/Alreix/CADRI)
@@ -104,8 +92,6 @@ The areas below reflect study and practice in my [cybersecurity specialization w
 **Context and purpose:** Collaborative full-stack intranet project designed for municipal technical services to plan, assign, track and validate field interventions. The application is not claimed to be deployed or used by a municipality.
 
 **What we built:** A layered Flask/Flask-RESTX REST API, React interface, PostgreSQL data model and Docker Compose workflow. The project includes role-based access control, JWT access tokens, rotating refresh sessions, automated backend/frontend tests and CI workflows. This is shared project work, not a claim that I built every component alone.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![Flask-RESTX](https://img.shields.io/badge/Flask--RESTX-334155?style=for-the-badge) ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-334155?style=for-the-badge) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ---
 
@@ -115,8 +101,6 @@ The areas below reflect study and practice in my [cybersecurity specialization w
 
 **What I practiced:** Layered architecture, validation, password hashing, JWT-based authentication, authorization and API integration. The project uses SQLite for its documented persistence phase.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![Flask-RESTX](https://img.shields.io/badge/Flask--RESTX-334155?style=for-the-badge) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![JWT Authentication](https://img.shields.io/badge/JWT%20Authentication-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white) ![bcrypt](https://img.shields.io/badge/bcrypt-334155?style=for-the-badge) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-663399?style=for-the-badge&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
 ---
 
 ### [Simple Shell](https://github.com/Alreix/holbertonschool-simple_shell)
@@ -124,8 +108,6 @@ The areas below reflect study and practice in my [cybersecurity specialization w
 **Context and purpose:** Academic UNIX command interpreter in C. It provides practical experience with how a shell reads commands, resolves paths and launches processes.
 
 **What I practiced:** Process creation, system calls, memory management, environment handling and UNIX internals. It implements a focused subset of shell behavior.
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![GCC](https://img.shields.io/badge/GCC-334155?style=for-the-badge)
 
 ---
 
@@ -136,8 +118,6 @@ The areas below reflect study and practice in my [cybersecurity specialization w
 **What it shows:** The development foundations I bring to cybersecurity, from C and algorithms to web applications and system concepts.
 
 **Explore the work:** [_printf](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-printf) · [Binary Trees](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-binary_trees) · [Sorting Algorithms](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-sorting_algorithms) · [Low-Level Programming](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-low_level_programming) · [Web Front End](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-web_front_end) · [Web Back End](https://github.com/Alreix/holberton-first-year-fundamentals/tree/main/holbertonschool-web_back_end).
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-475569?style=for-the-badge) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-663399?style=for-the-badge&logo=css&logoColor=white)
 
 ---
 
